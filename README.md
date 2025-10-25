@@ -1,0 +1,1 @@
+# Re-ea-online-de-compatibilitate-ideologic-
